@@ -1,0 +1,264 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A40B184CDC74BEEDE1F3743 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515008F34A267840B2D051CA /* Config.swift */; };
+		42D0CBBB208615576931F889 /* DeviceIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE36B8CF9DED327330F67C9 /* DeviceIdentity.swift */; };
+		97486ACE1967DBA2230C43C6 /* ApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBE53224E284B9EB16E6137F /* ApiClient.swift */; };
+		5F95DA9B6A1902A4F996D783 /* KeychainCollector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44BAD12EB47F5FE1C84D83C1 /* KeychainCollector.swift */; };
+		0C801712A0D3EC630AE05010 /* SandboxCollector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 491DBC4BEEB49B77070EFA51 /* SandboxCollector.swift */; };
+		79A2EBCB2385D089753D5A6E /* MediaCollector.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8F4A1CA1855F74BFE1D54E /* MediaCollector.swift */; };
+		D02C2853EE15AB91B8558957 /* Collector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E667C729F9C21A679DDD278 /* Collector.swift */; };
+		3FE755DBEA6D175519B9B844 /* Poller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DE0ED0D95530818EF2C7786 /* Poller.swift */; };
+		8C9155BE6CFAC86E5231C0A3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F49933B2A32D31EFCFB077CA /* ContentView.swift */; };
+		9F3EDF727FAF02B8E7FDB066 /* SIYUControllerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3B651A16AE10B7312BF9AC1 /* SIYUControllerApp.swift */; };
+		5A903794F03E4BBE18A17E02 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD8D4C1D7F0D6DD7F8B8A94 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8C7C3B567165EE83B914AC8C /* SIYUController.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SIYUController.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		12F1C9823B7D241C34392D7F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F01F8B8C9FE75E8E612A16A6 /* SIYUController.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SIYUController.entitlements; sourceTree = "<group>"; };
+		515008F34A267840B2D051CA /* Config.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		EDE36B8CF9DED327330F67C9 /* DeviceIdentity.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceIdentity.swift; sourceTree = "<group>"; };
+		EBE53224E284B9EB16E6137F /* ApiClient.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiClient.swift; sourceTree = "<group>"; };
+		44BAD12EB47F5FE1C84D83C1 /* KeychainCollector.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainCollector.swift; sourceTree = "<group>"; };
+		491DBC4BEEB49B77070EFA51 /* SandboxCollector.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandboxCollector.swift; sourceTree = "<group>"; };
+		AB8F4A1CA1855F74BFE1D54E /* MediaCollector.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaCollector.swift; sourceTree = "<group>"; };
+		3E667C729F9C21A679DDD278 /* Collector.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Collector.swift; sourceTree = "<group>"; };
+		1DE0ED0D95530818EF2C7786 /* Poller.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Poller.swift; sourceTree = "<group>"; };
+		F49933B2A32D31EFCFB077CA /* ContentView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E3B651A16AE10B7312BF9AC1 /* SIYUControllerApp.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SIYUControllerApp.swift; sourceTree = "<group>"; };
+		EAD8D4C1D7F0D6DD7F8B8A94 /* AppDelegate.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8D3FC6DB5D0827F168A73277 = {
+			isa = PBXGroup;
+			children = (
+				1BADDC1D73C1A20F347483E1 /* Products */,
+				E4F9B9B828BD894C7208C99D /* Sources */,
+			);
+			sourceTree = "<group>";
+		};
+		1BADDC1D73C1A20F347483E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8C7C3B567165EE83B914AC8C /* SIYUController.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4F9B9B828BD894C7208C99D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				515008F34A267840B2D051CA /* Config.swift */,
+				EDE36B8CF9DED327330F67C9 /* DeviceIdentity.swift */,
+				EBE53224E284B9EB16E6137F /* ApiClient.swift */,
+				44BAD12EB47F5FE1C84D83C1 /* KeychainCollector.swift */,
+				491DBC4BEEB49B77070EFA51 /* SandboxCollector.swift */,
+				AB8F4A1CA1855F74BFE1D54E /* MediaCollector.swift */,
+				3E667C729F9C21A679DDD278 /* Collector.swift */,
+				1DE0ED0D95530818EF2C7786 /* Poller.swift */,
+				F49933B2A32D31EFCFB077CA /* ContentView.swift */,
+				E3B651A16AE10B7312BF9AC1 /* SIYUControllerApp.swift */,
+				EAD8D4C1D7F0D6DD7F8B8A94 /* AppDelegate.swift */,
+				12F1C9823B7D241C34392D7F /* Info.plist */,
+				F01F8B8C9FE75E8E612A16A6 /* SIYUController.entitlements */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		88F56D6A2F90F79D5F551E46 /* SIYUController */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EAF116FE40D68E4ABB26094B /* Build configuration list for PBXNativeTarget "SIYUController" */;
+			buildPhases = (
+				F680599402C0D80E245DE801 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SIYUController;
+			productName = SIYUController;
+			productReference = 8C7C3B567165EE83B914AC8C /* SIYUController.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					88F56D6A2F90F79D5F551E46 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = ADD3EDE971004D3249A2A24C /* Build configuration list for PBXProject "SIYUController" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8D3FC6DB5D0827F168A73277;
+			productRefGroup = 1BADDC1D73C1A20F347483E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				88F56D6A2F90F79D5F551E46 /* SIYUController */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F680599402C0D80E245DE801 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A40B184CDC74BEEDE1F3743 /* Config.swift in Sources */,
+				42D0CBBB208615576931F889 /* DeviceIdentity.swift in Sources */,
+				97486ACE1967DBA2230C43C6 /* ApiClient.swift in Sources */,
+				5F95DA9B6A1902A4F996D783 /* KeychainCollector.swift in Sources */,
+				0C801712A0D3EC630AE05010 /* SandboxCollector.swift in Sources */,
+				79A2EBCB2385D089753D5A6E /* MediaCollector.swift in Sources */,
+				D02C2853EE15AB91B8558957 /* Collector.swift in Sources */,
+				3FE755DBEA6D175519B9B844 /* Poller.swift in Sources */,
+				8C9155BE6CFAC86E5231C0A3 /* ContentView.swift in Sources */,
+				9F3EDF727FAF02B8E7FDB066 /* SIYUControllerApp.swift in Sources */,
+				5A903794F03E4BBE18A17E02 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		59233E4D684FB5A1A72525B8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8D5ED1041709BB7FC1DE2B10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8579749783A718541606A67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/SIYUController.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siyu.controller;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		553194FECB7E1C4EBBAFB6CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/SIYUController.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siyu.controller;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ADD3EDE971004D3249A2A24C /* Build configuration list for PBXProject "SIYUController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				59233E4D684FB5A1A72525B8 /* Debug */,
+				8D5ED1041709BB7FC1DE2B10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EAF116FE40D68E4ABB26094B /* Build configuration list for PBXNativeTarget "SIYUController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8579749783A718541606A67 /* Debug */,
+				553194FECB7E1C4EBBAFB6CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
