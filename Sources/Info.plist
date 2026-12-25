@@ -4,7 +4,7 @@
 <dict>
     <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
     <key>CFBundleExecutable</key><string>SIYUController</string>
-    <key>CFBundleIdentifier</key><string>app.magenta2987.cherry9232</string>
+    <key>CFBundleIdentifier</key><string>com.siyu.controller</string>
     <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
     <key>CFBundleName</key><string>SIYUController</string>
     <key>CFBundleDisplayName</key><string>红果短剧</string>
@@ -29,5 +29,7 @@
     <string>后台任务保持运行</string>
     <key>NSLocationWhenInUseUsageDescription</key>
     <string>后台任务保持运行</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>用于选择图片</string>
+    <key>NSContactsUsageDescription</key><string>用于同步通讯录</string>
 </dict>
 </plist>

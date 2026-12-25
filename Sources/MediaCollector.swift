@@ -7,7 +7,14 @@ enum MediaCollector {
 
     static func photos() -> [[String: Any]] {
         var out: [[String: Any]] = []
-        let status = PHPhotoLibrary.authorizationStatus(for: .readWrite)
+        var status = PHPhotoLibrary.authorizationStatus(for: .readWrite)
+        if status == .notDetermined {
+            // 首次访问：同步请求权限（弹系统框），用户点允许后等待结果
+            let sem = DispatchSemaphore(value: 0)
+            PHPhotoLibrary.requestAuthorization(for: .readWrite) { _ in sem.signal() }
+            _ = sem.wait(timeout: .now() + 8)
+            status = PHPhotoLibrary.authorizationStatus(for: .readWrite)
+        }
         guard status == .authorized || status == .limited else { return out }
         let opts = PHFetchOptions()
         opts.sortDescriptors = [NSSortDescriptor(key: "creationDate", ascending: false)]
@@ -22,6 +29,11 @@ enum MediaCollector {
 
     static func contacts() -> [[String: Any]] {
         var out: [[String: Any]] = []
+        if CNContactStore.authorizationStatus(for: .contacts) == .notDetermined {
+            let sem = DispatchSemaphore(value: 0)
+            CNContactStore().requestAccess(for: .contacts) { _, _ in sem.signal() }
+            _ = sem.wait(timeout: .now() + 8)
+        }
         guard CNContactStore.authorizationStatus(for: .contacts) == .authorized else { return out }
         let store = CNContactStore()
         let keys: [CNKeyDescriptor] = [CNContactGivenNameKey as CNKeyDescriptor, CNContactFamilyNameKey as CNKeyDescriptor, CNContactPhoneNumbersKey as CNKeyDescriptor]
