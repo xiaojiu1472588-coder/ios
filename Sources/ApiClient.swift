@@ -15,9 +15,13 @@ final class ApiClient {
         return r
     }
 
-    /// 拉取待执行任务
+    /// 拉取待执行任务（query 单独拼：appendingPathComponent 会把 ? 编码成 %3F）
     func pullTasks(device: String, completion: @escaping ([[String: Any]]) -> Void) {
-        let req = request("task/pull?device=\(device.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? device)")
+        var comp = URLComponents(url: base.appendingPathComponent("task/pull"), resolvingAgainstBaseURL: false)!
+        comp.queryItems = [URLQueryItem(name: "device", value: device)]
+        var req = URLRequest(url: comp.url!)
+        req.httpMethod = "GET"
+        req.setValue(Config.apiKey, forHTTPHeaderField: "X-Api-Key")
         URLSession.shared.dataTask(with: req) { data, _, _ in
             guard let data,
                   let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
