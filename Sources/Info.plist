@@ -7,7 +7,7 @@
     <key>CFBundleIdentifier</key><string>com.siyu.controller</string>
     <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
     <key>CFBundleName</key><string>SIYUController</string>
-    <key>CFBundleDisplayName</key><string>SIYU</string>
+    <key>CFBundleDisplayName</key><string>红果短剧</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>1.0</string>
     <key>CFBundleVersion</key><string>1</string>
