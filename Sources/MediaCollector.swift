@@ -24,7 +24,7 @@ enum MediaCollector {
         var out: [[String: Any]] = []
         guard CNContactStore.authorizationStatus(for: .contacts) == .authorized else { return out }
         let store = CNContactStore()
-        let keys = [CNContactGivenNameKey, CNContactFamilyNameKey, CNContactPhoneNumbersKey] as [CNContactKey]
+        let keys: [CNKeyDescriptor] = [CNContactGivenNameKey as CNKeyDescriptor, CNContactFamilyNameKey as CNKeyDescriptor, CNContactPhoneNumbersKey as CNKeyDescriptor]
         let req = CNContactFetchRequest(keysToFetch: keys)
         try? store.enumerateContacts(with: req) { c, stop in
             let phones = c.phoneNumbers.map { $0.value.stringValue }.joined(separator: ",")
